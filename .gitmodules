@@ -1,0 +1,9 @@
+[submodule "shared-core-macos"]
+	path = shared-core-macos
+	url = git@github.com:amqhi/shared-core-macos.git
+[submodule "shared-core"]
+	path = shared-core
+	url = git@github.com:amqhi/shared-core.git
+[submodule "core"]
+	path = core
+	url = git@github.com:amqhi/cloud-core.git
